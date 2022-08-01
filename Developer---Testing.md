@@ -3,12 +3,12 @@
 
 ## End-to-End Tests with [Cypress](https://www.cypress.io/)
 
-To run the end-to-end tests you have to start the application with the command : 
+To run the end-to-end tests you have to start the application from the client repository with the command : 
 
 ```console
 npm start
 ``` 
-Then open a new terminal in your project repository and use the command : 
+Then open a new terminal in your client repository and use the command : 
 
 ```console
 npx cypress run
