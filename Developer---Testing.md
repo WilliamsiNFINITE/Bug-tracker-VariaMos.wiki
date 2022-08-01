@@ -26,7 +26,7 @@ npx cypress run --headed --no-exit
 
 To see more options, please visit the [official documentation](https://docs.cypress.io/guides/guides/command-line#Commands) on the Cypress website.
 
-Once the E2E tests are done, you will find a video in the folder /cypress/videos
+Once the E2E tests are done, you will find a video in the folder /client/cypress/videos
 
 ### Testing Playground
 
