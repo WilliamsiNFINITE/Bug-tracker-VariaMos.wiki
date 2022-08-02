@@ -47,7 +47,13 @@ I recommand using pgAdmin to do so. The following link will provide a video to h
 
 ### Launch the tests
 
-To run the end-to-end tests you have to start the application from the client repository with the command : 
+To run the end-to-end tests you have to start the server from its repository with the command :
+
+```console
+npm run dev
+```
+
+More over, you need to start the application from the client repository with the command : 
 
 ```console
 npm start
