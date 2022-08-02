@@ -1,4 +1,34 @@
-# Testing 
+# VariaMos Bug Tracker Tests
+
+VariaMos is a tool that is continuously and incrementally built through research results into a single tool that allows engineering and simulation of systems and families of systems (Self-Adaptive).
+
+VariaMos can be used in different roles:
+
+- Product line designer: The primary function is creating product lines and using the languages to create models.
+- Language developer: The primary function is to create, modify or extend the capability of the languages.
+- Core developer: The primary function is to create, modify or extend the core capabilities.
+
+This wiki shows how to setup the developping environment to be able in particular to run the different tests for the bug tracker.
+
+## Setup
+
+### Prerequisite
+
+You need to have the following installed :
+
+- [Git](https://git-scm.com/) 
+- [Node.js](https://nodejs.org/en/)
+
+### Clone directory
+
+You can clone this repository in the directory you want to make the installation with this command in the terminal:
+```console
+git clone https://github.com/WilliamsiNFINITE/VariaMosPLE.git
+```
+
+### Install dependencies
+
+To install the dependencies and finish the setup you can visit [this page](https://github.com/SamNzo/Bug-tracker-VariaMos#variamos-bug-tracker--pern-typescript-)
 
 
 ## End-to-End Tests with [Cypress](https://www.cypress.io/)
