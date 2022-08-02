@@ -47,18 +47,9 @@ I recommand using pgAdmin to do so. The following link will provide a video to h
 
 ### Launch the tests
 
-To run the end-to-end tests you have to start the server from its repository with the command :
+Before launching the tests, make sure you already have the server and the client running.
 
-```console
-npm run dev
-```
-
-More over, you need to start the application from the client repository with the command : 
-
-```console
-npm start
-``` 
-Then open a new terminal in your client repository and use the command : 
+Then, to run the end-to-end tests open a new terminal in your client repository and use the command : 
 
 ```console
 npx cypress run
@@ -113,7 +104,7 @@ For any request, [send me a mail](mailto:williams.hoarau@ensta-bretagne.org)
 To run the end-to-end tests locally with cypress you need to run the following commands
 
 ```command
-npx cypress run --record --key 39e6749b-822a-4c03-8157-1c881620f6ef
+npx cypress run --record --key 99301724-948d-4504-8154-830350b19ef7
 ``` 
 
 Make sure the application is running in an other terminal with the command
