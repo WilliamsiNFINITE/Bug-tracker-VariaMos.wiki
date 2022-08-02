@@ -34,6 +34,19 @@ To install the dependencies and finish the setup you can visit [this page](https
 
 ## End-to-End Tests with [Cypress](https://www.cypress.io/)
 
+### Prerequisite
+
+The test in the developping environment is currently using an admin profile that has to be created locally. To do so, you can start the server, then the client as it is explained in the [readme](https://github.com/SamNzo/Bug-tracker-VariaMos#variamos-bug-tracker--pern-typescript-). 
+Then you should sign up with the following credentials : 
+- Username : 'username2'
+- Password : 'password'
+- Email : 'email@email.com' (any valid email will do the work)
+Finally, the user account you just created should be upgraded to admin. 
+I recommand using pgAdmin to do so. The following link will provide a video to help you :
+
+
+### Launch the tests
+
 To run the end-to-end tests you have to start the application from the client repository with the command : 
 
 ```console
