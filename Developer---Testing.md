@@ -18,6 +18,7 @@ You need to have the following installed :
 
 - [Git](https://git-scm.com/) 
 - [Node.js](https://nodejs.org/en/)
+- [PostgreSQL](https://www.postgresql.org/)
 
 ### Clone directory
 
