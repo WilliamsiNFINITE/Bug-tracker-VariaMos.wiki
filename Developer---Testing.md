@@ -44,6 +44,8 @@ Then you should sign up with the following credentials :
 Finally, the user account you just created should be upgraded to admin. 
 I recommand using pgAdmin to do so. The following link will provide a video to help you :
 
+https://user-images.githubusercontent.com/91114817/182585976-e23b10e0-a535-4984-b75c-bbca5a6dfb47.mp4
+
 
 ### Launch the tests
 
