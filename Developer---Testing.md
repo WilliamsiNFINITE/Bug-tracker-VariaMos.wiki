@@ -24,7 +24,7 @@ You need to have the following installed :
 
 You can clone this repository in the directory you want to make the installation with this command in the terminal:
 ```console
-git clone https://github.com/WilliamsiNFINITE/VariaMosPLE.git
+git clone https://github.com/SamNzo/Bug-tracker-VariaMos.git
 ```
 
 ### Install dependencies
